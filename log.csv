@@ -168,3 +168,5 @@ date,number,title,difficulty,status
 2026-12-08T14:46:02,357,Count Numbers with Unique Digits,MEDIUM,Accepted
 2026-12-09T17:10:56,1002,Find Common Characters,EASY,Accepted
 2026-12-11T19:57:50,406,Queue Reconstruction by Height,MEDIUM,Accepted
+2026-12-12T18:45:00,685,Redundant Connection II,HARD,Accepted
+2026-12-12T18:45:12,377,Combination Sum IV,MEDIUM,Accepted
