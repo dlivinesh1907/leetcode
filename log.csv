@@ -170,3 +170,5 @@ date,number,title,difficulty,status
 2026-12-11T19:57:50,406,Queue Reconstruction by Height,MEDIUM,Accepted
 2026-12-12T18:45:00,685,Redundant Connection II,HARD,Accepted
 2026-12-12T18:45:12,377,Combination Sum IV,MEDIUM,Accepted
+2026-12-14T19:52:59,372,Super Pow,MEDIUM,Accepted
+2026-12-14T19:53:15,1030,Matrix Cells in Distance Order,EASY,Accepted
